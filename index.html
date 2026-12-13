@@ -12,12 +12,12 @@
     <div class="container">
       <a href="index.html" class="site-title">THE PUBLIC PERSPECTIVE</a>
       <p class="tagline">Beyond Opinions. Towards Understanding. | মতামতের বাইরে, যুক্তি ও উপলব্ধির সন্ধানে</p>
-      <nav>
-        <a href="index.html">প্রচ্ছদ</a>
-        <a href="column-1.html">অর্থনীতি</a>
-        <a href="column-2.html">শিক্ষা ও গবেষণা</a>
-        <a href="column-3.html">কৃষি ও পরিবেশ</a>
-        <a href="column-4.html">বিজ্ঞান ও প্রযুক্তি</a>
+      <nav id="category-nav">
+        <a href="#" data-filter="all" class="filter-link active-filter">সব কলাম</a>
+        <a href="#" data-filter="economy" class="filter-link">অর্থনীতি</a>
+        <a href="#" data-filter="education" class="filter-link">শিক্ষা ও গবেষণা</a>
+        <a href="#" data-filter="agriculture" class="filter-link">কৃষি ও পরিবেশ</a>
+        <a href="#" data-filter="science" class="filter-link">বিজ্ঞান ও প্রযুক্তি</a>
         <a href="write-for-us.html">লেখা পাঠান</a>
         <a href="#about">পরিচিতি</a>
       </nav>
@@ -25,51 +25,12 @@
   </header>
 
   <main class="container">
-    <span class="section-label">সাম্প্রতিক কলামসমূহ</span>
+    <span id="feed-heading" class="section-label">সাম্প্রতিক কলামসমূহ (সব বিভাগ)</span>
 
-    <!-- চতুর্থ কলাম (সর্বশেষ) -->
-    <article class="article-card">
-      <span class="section-label">বিজ্ঞান ও প্রযুক্তি</span>
-      <h2><a href="column-4.html">কৃত্রিম বুদ্ধিমত্তার যুগে বাংলাদেশ: আমরা কি কেবল প্রযুক্তির ভোক্তা হয়েই থাকব?</a></h2>
-      <div class="meta">লেখক: <strong>আবদুল আউয়াল চৌধুরী মাসুদ</strong> • Founding Editor</div>
-      <p class="excerpt">
-        কৃত্রিম বুদ্ধিমত্তা ও অটোমেশন বৈশ্বিক অর্থনীতি ও শ্রমবাজারের মানচিত্র বদলে দিচ্ছে। এই রূপান্তরের যুগে টিকে থাকতে হলে আমাদের প্রযুক্তি ব্যবহারের পাশাপাশি নিজস্ব গবেষণা ও উদ্ভাবনী সক্ষমতা গড়ে তুলতে হবে।
-      </p>
-      <a href="column-4.html" class="read-more">সম্পূর্ণ কলাম পড়ুন →</a>
-    </article>
-
-    <!-- তৃতীয় কলাম -->
-    <article class="article-card">
-      <span class="section-label">কৃষি, পরিবেশ ও জলবায়ু</span>
-      <h2><a href="column-3.html">জলবায়ু পরিবর্তনের অভিঘাত ও বাংলাদেশের কৃষি: কেবল সহনশীল জাত উদ্ভাবনই কি যথেষ্ট?</a></h2>
-      <div class="meta">লেখক: <strong>আবদুল আউয়াল চৌধুরী মাসুদ</strong> • Founding Editor</div>
-      <p class="excerpt">
-        বৈশ্বিক উষ্ণায়ন, লবণাক্ততা ও অনিয়মিত আবহাওয়ার মুখে আমাদের খাদ্যনিরাপত্তা টিকিয়ে রাখতে হলে বীজ প্রযুক্তির পাশাপাশি মাটির স্বাস্থ্য ও সমন্বিত কৃষি ব্যবস্থাপনায় নজর দিতে হবে।
-      </p>
-      <a href="column-3.html" class="read-more">সম্পূর্ণ কলাম পড়ুন →</a>
-    </article>
-
-    <!-- দ্বিতীয় কলাম -->
-    <article class="article-card">
-      <span class="section-label">শিক্ষা ও গবেষণা</span>
-      <h2><a href="column-2.html">বিশ্ববিদ্যালয় কি কেবল সনদ তৈরির কারখানা, নাকি জ্ঞান সৃষ্টির কেন্দ্র?</a></h2>
-      <div class="meta">লেখক: <strong>আবদুল আউয়াল চৌধুরী মাসুদ</strong> • Founding Editor</div>
-      <p class="excerpt">
-        উচ্চশিক্ষার প্রসার ঘটেছে ঠিকই, কিন্তু গবেষণার সংস্কৃতি ও কর্মমুখী দক্ষতার ঘাটতি দূর না হলে এই সনদ আমাদের কতদূর এগিয়ে নেবে? দেশের উচ্চশিক্ষা ব্যবস্থার কাঠামোগত সীমাবদ্ধতা ও উত্তরণের পথ নিয়ে বিশ্লেষণ।
-      </p>
-      <a href="column-2.html" class="read-more">সম্পূর্ণ কলাম পড়ুন →</a>
-    </article>
-
-    <!-- প্রথম কলাম -->
-    <article class="article-card">
-      <span class="section-label">অর্থনীতি ও জনজীবন</span>
-      <h2><a href="column-1.html">সরকারি কর্মচারীদের বেতন বাড়লেই বাজারে আগুন কেন?</a></h2>
-      <div class="meta">লেখক: <strong>আবদুল আউয়াল চৌধুরী মাসুদ</strong> • Founding Editor</div>
-      <p class="excerpt">
-        একটি ক্ষুদ্র জনগোষ্ঠীর ন্যায্য বেতন বৃদ্ধিকে কেন্দ্র করে গোটা দেশের বাজারে মূল্যবৃদ্ধির যে প্রবণতা দেখা যায়, তার অর্থনৈতিক যৌক্তিকতা কতটুকু? সরকারি কর্মচারীদের ন্যায্য অধিকার এবং বাজারের অযৌক্তিক মূল্যবৃদ্ধির দায় কার—তা নিয়ে যুক্তিনির্ভর বিশ্লেষণ।
-      </p>
-      <a href="column-1.html" class="read-more">সম্পূর্ণ কলাম পড়ুন →</a>
-    </article>
+    <!-- এখানে columns.json থেকে অটোমেটিক কলামের কার্ড তৈরি হবে -->
+    <div id="articles-container">
+      <p>কলাম লোড হচ্ছে...</p>
+    </div>
 
     <section id="about" class="article-card">
       <span class="section-label">প্ল্যাটফর্ম পরিচিতি</span>
@@ -85,6 +46,65 @@
       <p>© ২০২৬ সর্বস্বত্ব সংরক্ষিত।</p>
     </div>
   </footer>
+
+  <script>
+    let allColumns = [];
+    const container = document.getElementById('articles-container');
+    const feedHeading = document.getElementById('feed-heading');
+    const filterLinks = document.querySelectorAll('.filter-link');
+
+    // কার্ড রেন্ডার করার ফাংশন
+    function renderColumns(category) {
+      const filtered = category === 'all'
+        ? allColumns
+        : allColumns.filter(col => col.category === category);
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="article-card"><p>এই বিভাগে এখনো কোনো কলাম প্রকাশিত হয়নি।</p></div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(col => `
+        <article class="article-card">
+          <span class="section-label">${col.categoryLabel}</span>
+          <h2><a href="${col.file}">${col.title}</a></h2>
+          <div class="meta">লেখক: <strong>${col.author}</strong> • ${col.role}</div>
+          <p class="excerpt">${col.excerpt}</p>
+          <a href="${col.file}" class="read-more">সম্পূর্ণ কলাম পড়ুন →</a>
+        </article>
+      `).join('');
+    }
+
+    // columns.json থেকে ডেটা লোড
+    fetch('columns.json')
+      .then(response => response.json())
+      .then(data => {
+        allColumns = data;
+        renderColumns('all');
+      })
+      .catch(error => {
+        container.innerHTML = '<div class="article-card"><p>কলাম লোড করতে সমস্যা হয়েছে। অনুগ্রহ করে পেজটি রিফ্রেশ করুন।</p></div>';
+        console.error('Error loading columns:', error);
+      });
+
+    // বিভাগ ফিল্টার ইভেন্ট
+    filterLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        filterLinks.forEach(item => item.classList.remove('active-filter'));
+        link.classList.add('active-filter');
+
+        const selectedCategory = link.getAttribute('data-filter');
+        const categoryName = link.textContent.trim();
+
+        feedHeading.textContent = selectedCategory === 'all'
+          ? 'সাম্প্রতিক কলামসমূহ (সব বিভাগ)'
+          : `বিভাগ: ${categoryName}`;
+
+        renderColumns(selectedCategory);
+      });
+    });
+  </script>
 
 </body>
 </html>
