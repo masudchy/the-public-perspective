@@ -12,7 +12,13 @@
     <div class="container">
       <a href="index.html" class="site-title">THE PUBLIC PERSPECTIVE</a>
       <p class="tagline">Beyond Opinions. Towards Understanding. | মতামতের বাইরে, যুক্তি ও উপলব্ধির সন্ধানে</p>
-      <nav>
+      <div class="share-box">
+        <span class="share-label">কলামটি শেয়ার করুন:</span>
+        <a id="fb-share" href="#" target="_blank" rel="noopener noreferrer" class="share-btn share-fb">Facebook</a>
+        <a id="li-share" href="#" target="_blank" rel="noopener noreferrer" class="share-btn share-li">LinkedIn</a>
+        <button id="copy-link" type="button" class="share-btn share-copy">লিংক কপি করুন</button>
+      </div>
+      <div class="author-box"
         <a href="index.html">← প্রচ্ছদে ফিরুন</a>
         <a href="column-1.html">অর্থনীতি</a>
       </nav>
@@ -60,6 +66,20 @@
       <p>© ২০২৬ সর্বস্বত্ব সংরক্ষিত।</p>
     </div>
   </footer>
+<script>
+    const pageUrl = encodeURIComponent(window.location.href);
+    const pageTitle = encodeURIComponent(document.title);
 
+    document.getElementById('fb-share').href = `https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`;
+    document.getElementById('li-share').href = `https://www.linkedin.com/sharing/share-offsite/?url=${pageUrl}`;
+
+    const copyBtn = document.getElementById('copy-link');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        copyBtn.textContent = 'লিংক কপি হয়েছে ✓';
+        setTimeout(() => { copyBtn.textContent = 'লিংক কপি করুন'; }, 2000);
+      });
+    });
+  </script>
 </body>
 </html>
